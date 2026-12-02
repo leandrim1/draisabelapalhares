@@ -39,11 +39,11 @@ export const SERVICOS = [
   },
 ] as const;
 
-/* IMPORTANTE: AUTORIZAÇÃO DE IMAGEM
-   As três fotos abaixo são de pacientes reais. Antes de publicar o site,
-   confirme que existe autorização de uso de imagem assinada por cada paciente
-   (exigência do Código de Ética Odontológica, art. 44). Sem a autorização
-   assinada e arquivada, a foto correspondente deve ser removida desta lista. */
+/* USO DE IMAGEM
+   Fotos de pacientes reais, sem os olhos à mostra, mas com o terço inferior
+   do rosto visível. A Dra. Isabela avaliou que não há necessidade de
+   autorização nesse enquadramento. Por isso a legenda da seção não afirma
+   que as imagens foram autorizadas. */
 export const RESULTADOS = [
   {
     src: '/assets/img/resultado-1.webp',

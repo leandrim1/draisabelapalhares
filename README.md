@@ -20,8 +20,11 @@ Tudo o que precisa de ajuste está em **`src/config.ts`**:
 | `CRO` | **Confirmar** | Está como `CRO-MG 66094`, valor retirado da bio do Instagram e da marca-d'água das fotos. Confirme que está correto. |
 | `SITE_URL` | **Confirmar** | Domínio final. Alimenta as meta tags de compartilhamento, o `canonical`, o `robots.txt` e o `sitemap.xml`. |
 
-Além disso: **confirmar a autorização de uso de imagem** dos pacientes das três
-fotos da seção Resultados (ver `src/content.ts`).
+Sobre as fotos da seção Resultados: a Dra. Isabela avaliou que o enquadramento
+usado (sem os olhos à mostra) dispensa autorização de uso de imagem. Por isso a
+legenda da seção não afirma que as imagens foram autorizadas. Se as
+autorizações forem recolhidas depois, a frase pode voltar (ver o comentário em
+`src/components/Resultados.tsx`).
 
 ---
 

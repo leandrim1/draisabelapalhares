@@ -18,11 +18,12 @@ export function Resultados() {
           </p>
         </Reveal>
 
-        {/* AUTORIZAÇÃO DE IMAGEM: pendente de confirmação.
-            O Código de Ética Odontológica (art. 44) exige autorização de uso de
-            imagem assinada por cada paciente antes da divulgação. Confirme que
-            as três autorizações estão assinadas e arquivadas; sem isso, remova a
-            foto correspondente de RESULTADOS em src/content.ts. */}
+        {/* USO DE IMAGEM
+            As fotos não mostram os olhos, mas mostram o terço inferior do rosto.
+            A legenda abaixo não afirma que há autorização, justamente porque não
+            há documento assinado em mãos. Se as autorizações forem recolhidas,
+            a frase "Imagens autorizadas pelos pacientes." pode voltar ao fim do
+            texto do aviso. */}
         <ul className="galeria">
           {RESULTADOS.map((foto, i) => (
             <Reveal as="li" key={foto.src} delay={i * 90}>
@@ -56,7 +57,7 @@ export function Resultados() {
 
         <Reveal>
           <p className="galeria__aviso">
-            Resultados podem variar de acordo com cada caso. Imagens autorizadas pelos pacientes.
+            Resultados podem variar de acordo com cada caso.
           </p>
         </Reveal>
       </div>
