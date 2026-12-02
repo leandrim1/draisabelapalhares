@@ -77,7 +77,7 @@ export function Header() {
             Isabela Palhares
             <small>Cirurgiã-dentista</small>
           </span>
-          <span className="so-leitor-tela">— voltar ao início</span>
+          <span className="so-leitor-tela">, voltar ao início</span>
         </a>
 
         <nav className="cabecalho__nav" aria-label="Navegação principal">

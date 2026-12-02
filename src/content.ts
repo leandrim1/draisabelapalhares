@@ -39,7 +39,7 @@ export const SERVICOS = [
   },
 ] as const;
 
-/* IMPORTANTE — AUTORIZAÇÃO DE IMAGEM
+/* IMPORTANTE: AUTORIZAÇÃO DE IMAGEM
    As três fotos abaixo são de pacientes reais. Antes de publicar o site,
    confirme que existe autorização de uso de imagem assinada por cada paciente
    (exigência do Código de Ética Odontológica, art. 44). Sem a autorização
@@ -99,7 +99,7 @@ export const CLINICA = {
   cidade: 'Patos de Minas',
   uf: 'MG',
   pais: 'BR',
-  horario: 'Seg a Sex, 8h às 12h • 13h30 às 18h',
+  horario: 'Seg a sex, das 8h às 12h e das 13h30 às 18h',
 } as const;
 
 export const ENDERECO_BUSCA = `${CLINICA.nome}, ${CLINICA.rua}, ${CLINICA.bairro}, ${CLINICA.cidade} - ${CLINICA.uf}`;

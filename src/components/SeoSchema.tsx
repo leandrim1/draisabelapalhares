@@ -12,9 +12,9 @@ export function SeoSchema() {
     '@context': 'https://schema.org',
     '@type': 'Dentist',
     '@id': `${CONFIG.SITE_URL}/#clinica`,
-    name: 'Dra. Isabela Palhares — Estética Dental',
+    name: 'Dra. Isabela Palhares',
     description:
-      'Cirurgiã-dentista com foco em estética dental: clareamento e facetas em resina composta, em Patos de Minas — MG.',
+      'Cirurgiã-dentista com foco em estética dental: clareamento e facetas em resina composta, em Patos de Minas, MG.',
     url: CONFIG.SITE_URL,
     image: `${CONFIG.SITE_URL}/assets/img/og-capa.jpg`,
     logo: `${CONFIG.SITE_URL}/assets/img/monograma.png`,
@@ -30,7 +30,7 @@ export function SeoSchema() {
     },
     areaServed: {
       '@type': 'City',
-      name: `${CLINICA.cidade} — ${CLINICA.uf}`,
+      name: `${CLINICA.cidade}, ${CLINICA.uf}`,
     },
     openingHoursSpecification: [
       {

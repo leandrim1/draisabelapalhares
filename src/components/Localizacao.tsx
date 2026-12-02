@@ -9,7 +9,7 @@ export function Localizacao() {
           <p className="sobrancelha sobrancelha--clara">Localização</p>
           <h2 id="localizacao-titulo">Venha me conhecer</h2>
           <p className="destaque">
-            Atendo na {CLINICA.nome}, em {CLINICA.cidade} — {CLINICA.uf}.
+            Atendo na {CLINICA.nome}, em {CLINICA.cidade}, {CLINICA.uf}.
           </p>
 
           <dl className="ficha">
@@ -20,9 +20,9 @@ export function Localizacao() {
             <div>
               <dt>Endereço</dt>
               <dd>
-                {CLINICA.rua} — {CLINICA.bairro}
+                {CLINICA.rua}, {CLINICA.bairro}
                 <br />
-                {CLINICA.cidade} — {CLINICA.uf}
+                {CLINICA.cidade} - {CLINICA.uf}
               </dd>
             </div>
             <div>
@@ -39,7 +39,7 @@ export function Localizacao() {
         <Reveal className="mapa" from="direita">
           <iframe
             src={MAPS_EMBED}
-            title={`Mapa com a localização da ${CLINICA.nome}, ${CLINICA.rua}, ${CLINICA.cidade} — ${CLINICA.uf}`}
+            title={`Mapa com a localização da ${CLINICA.nome}, ${CLINICA.rua}, ${CLINICA.cidade}, ${CLINICA.uf}`}
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
             allowFullScreen

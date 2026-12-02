@@ -17,7 +17,7 @@ export function useReveal(): void {
     const observador = new IntersectionObserver(
       (entradas) => {
         entradas.forEach((entrada) => {
-          /* Revela quando o bloco entra na tela — e também quando a página
+          /* Revela quando o bloco entra na tela e também quando a página
              já passou por ele (salto por âncora ou rolagem muito rápida),
              para que nenhum trecho fique invisível. */
           const jaPassou = entrada.boundingClientRect.bottom < 0;

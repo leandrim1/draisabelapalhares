@@ -19,10 +19,12 @@ export function Footer() {
         />
         <p className="rodape__nome">Dra. Isabela Palhares</p>
         <p className="rodape__registro">
-          Cirurgiã-dentista · {CONFIG.CRO}
+          Cirurgiã-dentista, {CONFIG.CRO}
         </p>
         <p className="rodape__endereco">
-          {CLINICA.nome} · {CLINICA.rua}, {CLINICA.bairro} · {CLINICA.cidade} — {CLINICA.uf}
+          {CLINICA.nome}
+          <br />
+          {CLINICA.rua}, {CLINICA.bairro}, {CLINICA.cidade} - {CLINICA.uf}
         </p>
 
         {hasInstagram && (

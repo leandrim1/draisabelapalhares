@@ -33,7 +33,7 @@ export function Servicos() {
                 <WhatsAppIcon size={18} />
                 <span>
                   {servico.cta}
-                  <span className="so-leitor-tela"> — {servico.titulo}</span>
+                  <span className="so-leitor-tela">: {servico.titulo}</span>
                 </span>
               </a>
             </Reveal>

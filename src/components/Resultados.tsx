@@ -18,7 +18,7 @@ export function Resultados() {
           </p>
         </Reveal>
 
-        {/* AUTORIZAÇÃO DE IMAGEM — pendente de confirmação.
+        {/* AUTORIZAÇÃO DE IMAGEM: pendente de confirmação.
             O Código de Ética Odontológica (art. 44) exige autorização de uso de
             imagem assinada por cada paciente antes da divulgação. Confirme que
             as três autorizações estão assinadas e arquivadas; sem isso, remova a

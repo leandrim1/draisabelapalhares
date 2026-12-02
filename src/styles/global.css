@@ -1,5 +1,5 @@
 /* ===========================================================================
-   Dra. Isabela Palhares — folha de estilo principal
+   Dra. Isabela Palhares: folha de estilo principal
    Escrita mobile-first: o padrão é o celular; telas maiores recebem ajustes
    nas media queries no fim de cada bloco.
    =========================================================================== */
@@ -14,9 +14,9 @@
   --rose: #b58a86;          /* apenas decorativo: filetes, bordas, ornamentos */
 
   /* Variações criadas para garantir contraste AA.
-     O rosé original (#B58A86) atinge só 2,6:1 sobre o creme — reprova em
+     O rosé original (#B58A86) atinge só 2,6:1 sobre o creme e reprova em
      texto. Estas duas versões passam em qualquer fundo do site. */
-  --rose-texto: #7e4d49;    /* 5,99:1 no creme · 4,94:1 na areia */
+  --rose-texto: #7e4d49;    /* 5,99:1 no creme, 4,94:1 na areia */
   --rose-claro: #d8bbb6;    /* 8,66:1 no vinho escuro */
 
   --tinta: #3a2326;
@@ -123,7 +123,7 @@ p {
 }
 
 /* A manuscrita (Pinyon Script) aparece só em título de seção, em corpo
-   grande — nunca em parágrafo, como pede a identidade visual. */
+   grande, nunca em parágrafo, como pede a identidade visual. */
 .manuscrita {
   font-family: 'Pinyon Script', 'Cormorant Garamond', cursive;
   font-weight: 400;

@@ -43,5 +43,5 @@ writeFileSync(
 
 rmSync(resolve(raizProjeto, 'dist-ssr'), { recursive: true, force: true });
 
-console.log('✓ Página pré-renderizada em dist/index.html');
-console.log('✓ robots.txt e sitemap.xml gerados');
+console.log('Página pré-renderizada em dist/index.html');
+console.log('robots.txt e sitemap.xml gerados');

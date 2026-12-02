@@ -1,5 +1,5 @@
 /* ===========================================================================
-   CONFIGURAÇÃO DO SITE — Dra. Isabela Palhares
+   CONFIGURAÇÃO DO SITE DA DRA. ISABELA PALHARES
    ---------------------------------------------------------------------------
    Este é o ÚNICO arquivo que precisa ser editado para colocar o site no ar.
    Todos os links de WhatsApp, o CRO e o Instagram são gerados a partir daqui.
@@ -11,14 +11,14 @@ export const CONFIG = {
   WHATSAPP_NUMBER: '5534991981265',
 
   /** Registro no Conselho Regional de Odontologia, confirmado pela Dra.
-   *  Isabela — mesma grafia usada na bio do Instagram. */
+   *  Isabela, na mesma grafia usada na bio do Instagram. */
   CRO: 'CRO|MG 66094',
 
   /** URL completa do perfil no Instagram.
    *  Use '#' para esconder o ícone do Instagram no site. */
   INSTAGRAM_URL: 'https://www.instagram.com/draisabelapalhares',
 
-  /** Domínio final do site — usado nas meta tags de compartilhamento (Open Graph). */
+  /** Domínio final do site, usado nas meta tags de compartilhamento (Open Graph). */
   SITE_URL: 'https://draisabelapalhares.com.br',
 } as const;
 

@@ -1,7 +1,7 @@
 # Site da Dra. Isabela Palhares
 
 Landing page de página única da Dra. Isabela Palhares, cirurgiã-dentista em
-Patos de Minas — MG, com foco em estética dental (clareamento e facetas em
+Patos de Minas - MG, com foco em estética dental (clareamento e facetas em
 resina composta). Substitui o site anterior feito no Canva.
 
 Feito em **React + TypeScript + Vite**, com pré-renderização para HTML estático
@@ -9,14 +9,14 @@ no build (bom para SEO e para o primeiro carregamento).
 
 ---
 
-## ⚠️ Antes de publicar — o que falta preencher
+## Antes de publicar: o que falta preencher
 
 Tudo o que precisa de ajuste está em **`src/config.ts`**:
 
 | Campo | Situação | O que fazer |
 |---|---|---|
-| `WHATSAPP_NUMBER` | ✅ Preenchido | `5534991981265`. |
-| `INSTAGRAM_URL` | ✅ Preenchido | `https://www.instagram.com/draisabelapalhares`. |
+| `WHATSAPP_NUMBER` | Preenchido | `5534991981265`. |
+| `INSTAGRAM_URL` | Preenchido | `https://www.instagram.com/draisabelapalhares`. |
 | `CRO` | **Confirmar** | Está como `CRO-MG 66094`, valor retirado da bio do Instagram e da marca-d'água das fotos. Confirme que está correto. |
 | `SITE_URL` | **Confirmar** | Domínio final. Alimenta as meta tags de compartilhamento, o `canonical`, o `robots.txt` e o `sitemap.xml`. |
 
@@ -47,7 +47,8 @@ O `build` gera a pasta `dist/` pronta para hospedagem estática.
 
 ## Deploy na Vercel
 
-O `vercel.json` já está configurado (`npm run build` → `dist/`). Basta importar
+O `vercel.json` já está configurado para rodar `npm run build` e publicar a
+pasta `dist/`. Basta importar
 o repositório na Vercel; nenhuma variável de ambiente é necessária.
 
 ## Estrutura
@@ -55,7 +56,7 @@ o repositório na Vercel; nenhuma variável de ambiente é necessária.
 ```
 index.html              meta tags, SEO, fontes e ícones
 src/
-  config.ts             ← ÚNICO arquivo a editar para publicar
+  config.ts             ÚNICO arquivo a editar para publicar
   content.ts            todos os textos e dados do site
   App.tsx               ordem das seções
   components/           uma seção por arquivo
@@ -72,14 +73,14 @@ public/assets/img/      imagens otimizadas em WebP + monograma PNG
   usam `--rose-texto` (`#7E4D49`, 5,99:1) e `--rose-claro` (`#D8BBB6`) nos
   fundos escuros.
 - **Sem JavaScript:** o conteúdo é pré-renderizado e as animações de entrada só
-  escondem blocos quando o JS está ativo — a página continua legível de todo
+  escondem blocos quando o JS está ativo, então a página continua legível de todo
   modo.
-- **Publicidade odontológica:** os textos seguem o Código de Ética do CFO —
+- **Publicidade odontológica:** os textos seguem o Código de Ética do CFO:
   sem promessa de resultado, sem preço ou promoção, sem depoimentos e sem
   linguagem sensacionalista.
 
 ## Verificações feitas
 
-Lighthouse (mobile, build de produção): desempenho 96 · acessibilidade 100 ·
-boas práticas 100 · SEO 100. Testado em 375px, 768px e 1280px, com navegação
+Lighthouse (mobile, build de produção): desempenho 96, acessibilidade 100,
+boas práticas 100 e SEO 100. Testado em 375px, 768px e 1280px, com navegação
 por teclado no menu, no acordeão e no lightbox.

@@ -6,14 +6,14 @@ export function Hero() {
     <section className="hero" id="topo">
       <div className="limite hero__grade">
         <div className="hero__texto" data-reveal="baixo">
-          <p className="sobrancelha">Cirurgiã-dentista · Estética dental</p>
+          <p className="sobrancelha">Cirurgiã-dentista e estética dental</p>
           <h1>
             Seu sorriso, com naturalidade
             <br className="so-desktop" /> e sofisticação.
           </h1>
           <p className="destaque">
-            Clareamento e facetas em resina com técnica, delicadeza e atendimento humanizado — para
-            resultados que valorizam a sua beleza e a sua confiança.
+            Clareamento e facetas em resina com técnica, delicadeza e atendimento humanizado,
+            para resultados que valorizam a sua beleza e a sua confiança.
           </p>
           <div className="hero__acoes">
             <a
