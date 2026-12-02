@@ -10,10 +10,9 @@ export const CONFIG = {
    *  55 (Brasil) + 34 (DDD) + 99198-1265. */
   WHATSAPP_NUMBER: '5534991981265',
 
-  /** Registro no Conselho Regional de Odontologia.
-   *  Pré-preenchido a partir da bio do Instagram e da marca-d'água das fotos
-   *  ("CRO/MG 66094"). >>> CONFIRMAR antes de publicar <<< */
-  CRO: 'CRO-MG 66094',
+  /** Registro no Conselho Regional de Odontologia, confirmado pela Dra.
+   *  Isabela — mesma grafia usada na bio do Instagram. */
+  CRO: 'CRO|MG 66094',
 
   /** URL completa do perfil no Instagram.
    *  Use '#' para esconder o ícone do Instagram no site. */

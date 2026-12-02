@@ -37,7 +37,13 @@ export function Footer() {
           </a>
         )}
 
-        <p className="rodape__copy">© {ano} Dra. Isabela Palhares. Todos os direitos reservados.</p>
+        {/* O HTML é gerado no build, então o ano fica congelado na data da
+            publicação. Com suppressHydrationWarning o React atualiza o ano no
+            navegador, sem avisar sobre a diferença: na virada do ano o rodapé
+            se corrige sozinho, mesmo sem um novo deploy. */}
+        <p className="rodape__copy" suppressHydrationWarning>
+          © {ano} Dra. Isabela Palhares. Todos os direitos reservados.
+        </p>
       </div>
     </footer>
   );

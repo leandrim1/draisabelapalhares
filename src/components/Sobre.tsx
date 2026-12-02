@@ -7,7 +7,7 @@ export function Sobre() {
         <Reveal className="sobre__foto" from="esquerda">
           <img
             src="/assets/img/retrato-sobre.webp"
-            alt="Dra. Isabela Palhares, cirurgiã-dentista, em retrato aproximado."
+            alt="Dra. Isabela Palhares, cirurgiã-dentista, em retrato de estúdio."
             width={560}
             height={700}
             loading="lazy"
