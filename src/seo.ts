@@ -1,37 +1,39 @@
-import { CONFIG, hasInstagram } from '../config';
-import { CLINICA } from '../content';
+import { CONFIG, hasInstagram } from './config';
+import { CLINICA } from './content';
 
 /** Dados estruturados (schema.org) para a busca do Google.
- *  Gerados a partir do CONFIG, para não existir informação duplicada. */
-export function SeoSchema() {
+ *  Montados durante o build, em scripts/prerender.mjs, porque dependem do
+ *  endereço final do site — que pode vir do CONFIG ou da própria Vercel.
+ *  Ficam no <head> do HTML e não entram no JavaScript enviado ao visitante. */
+export function construirSchema(siteUrl: string) {
+  const base = siteUrl.replace(/\/$/, '');
   const telefone = CONFIG.WHATSAPP_NUMBER.includes('X')
     ? undefined
     : `+${CONFIG.WHATSAPP_NUMBER}`;
 
-  const dados = {
+  const endereco = {
+    '@type': 'PostalAddress',
+    streetAddress: CLINICA.rua,
+    addressLocality: CLINICA.cidade,
+    addressRegion: CLINICA.uf,
+    addressCountry: CLINICA.pais,
+  };
+
+  return {
     '@context': 'https://schema.org',
     '@type': 'Dentist',
-    '@id': `${CONFIG.SITE_URL}/#clinica`,
+    ...(base ? { '@id': `${base}/#clinica`, url: base } : {}),
     name: 'Dra. Isabela Palhares',
     description:
       'Cirurgiã-dentista com foco em estética dental: clareamento e facetas em resina composta, em Patos de Minas, MG.',
-    url: CONFIG.SITE_URL,
-    image: `${CONFIG.SITE_URL}/assets/img/og-capa.jpg`,
-    logo: `${CONFIG.SITE_URL}/assets/img/monograma.png`,
+    ...(base
+      ? { image: `${base}/assets/img/og-capa.jpg`, logo: `${base}/assets/img/monograma.png` }
+      : {}),
     ...(telefone ? { telephone: telefone } : {}),
     ...(hasInstagram ? { sameAs: [CONFIG.INSTAGRAM_URL] } : {}),
     priceRange: '$$',
-    address: {
-      '@type': 'PostalAddress',
-      streetAddress: CLINICA.rua,
-      addressLocality: CLINICA.cidade,
-      addressRegion: CLINICA.uf,
-      addressCountry: CLINICA.pais,
-    },
-    areaServed: {
-      '@type': 'City',
-      name: `${CLINICA.cidade}, ${CLINICA.uf}`,
-    },
+    address: endereco,
+    areaServed: { '@type': 'City', name: `${CLINICA.cidade}, ${CLINICA.uf}` },
     openingHoursSpecification: [
       {
         '@type': 'OpeningHoursSpecification',
@@ -57,24 +59,7 @@ export function SeoSchema() {
       jobTitle: 'Cirurgiã-dentista',
       identifier: CONFIG.CRO,
       ...(hasInstagram ? { sameAs: [CONFIG.INSTAGRAM_URL] } : {}),
-      worksFor: {
-        '@type': 'Dentist',
-        name: CLINICA.nome,
-        address: {
-          '@type': 'PostalAddress',
-          streetAddress: CLINICA.rua,
-          addressLocality: CLINICA.cidade,
-          addressRegion: CLINICA.uf,
-          addressCountry: CLINICA.pais,
-        },
-      },
+      worksFor: { '@type': 'Dentist', name: CLINICA.nome, address: endereco },
     },
   };
-
-  return (
-    <script
-      type="application/ld+json"
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(dados) }}
-    />
-  );
 }

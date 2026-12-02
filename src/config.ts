@@ -18,8 +18,15 @@ export const CONFIG = {
    *  Use '#' para esconder o ícone do Instagram no site. */
   INSTAGRAM_URL: 'https://www.instagram.com/draisabelapalhares',
 
-  /** Domínio final do site, usado nas meta tags de compartilhamento (Open Graph). */
-  SITE_URL: 'https://draisabelapalhares.com.br',
+  /** Endereço final do site.
+   *
+   *  Deixe vazio enquanto não houver domínio próprio: na Vercel o endereço de
+   *  produção (algo como draisabelapalhares.vercel.app) é detectado sozinho
+   *  durante o build e usado no canonical, no compartilhamento e no sitemap.
+   *
+   *  Quando o domínio for registrado, basta escrever aqui, com https e sem
+   *  barra no fim: 'https://draisabelapalhares.com.br'. */
+  SITE_URL: '',
 } as const;
 
 /** Monta um link de WhatsApp com mensagem pré-preenchida. */

@@ -18,7 +18,7 @@ Tudo o que precisa de ajuste está em **`src/config.ts`**:
 | `WHATSAPP_NUMBER` | Preenchido | `5534991981265`. |
 | `INSTAGRAM_URL` | Preenchido | `https://www.instagram.com/draisabelapalhares`. |
 | `CRO` | **Confirmar** | Está como `CRO-MG 66094`, valor retirado da bio do Instagram e da marca-d'água das fotos. Confirme que está correto. |
-| `SITE_URL` | **Confirmar** | Domínio final. Alimenta as meta tags de compartilhamento, o `canonical`, o `robots.txt` e o `sitemap.xml`. |
+| `SITE_URL` | Vazio de propósito | Ainda não há domínio próprio. Na Vercel, o endereço de produção é detectado sozinho no build. Quando o domínio for registrado, escreva aqui (com `https` e sem barra no fim) e tudo passa a apontar para ele. |
 
 Sobre as fotos da seção Resultados: a Dra. Isabela avaliou que o enquadramento
 usado (sem os olhos à mostra) dispensa autorização de uso de imagem. Por isso a
@@ -65,6 +65,7 @@ src/
   components/           uma seção por arquivo
   hooks/                animação ao rolar e destaque do menu
   styles/global.css     folha de estilo (mobile-first)
+src/seo.ts              dados estruturados (schema.org), montados no build
 scripts/prerender.mjs   gera o HTML estático, robots.txt e sitemap.xml
 public/assets/img/      imagens otimizadas em WebP + monograma PNG
 ```

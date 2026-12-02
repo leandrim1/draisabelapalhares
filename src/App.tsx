@@ -9,7 +9,6 @@ import { Localizacao } from './components/Localizacao';
 import { Contato } from './components/Contato';
 import { Footer } from './components/Footer';
 import { BotaoFlutuante } from './components/BotaoFlutuante';
-import { SeoSchema } from './components/SeoSchema';
 import { useReveal } from './hooks/useReveal';
 
 export default function App() {
@@ -36,7 +35,6 @@ export default function App() {
 
       <Footer />
       <BotaoFlutuante />
-      <SeoSchema />
     </>
   );
 }

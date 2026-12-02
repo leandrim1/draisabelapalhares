@@ -10,7 +10,6 @@
       name="description"
       content="Cirurgiã-dentista em Patos de Minas - MG, com foco em estética dental: clareamento e facetas em resina composta, com técnica, delicadeza e atendimento humanizado."
     />
-    <link rel="canonical" href="__SITE_URL__/" />
     <meta name="robots" content="index, follow" />
 
     <!-- Compartilhamento em redes sociais -->
@@ -22,12 +21,16 @@
       property="og:description"
       content="Clareamento e facetas em resina com técnica, delicadeza e atendimento humanizado. Agende sua avaliação pelo WhatsApp."
     />
+    <!-- url-absoluta:inicio (estas tags só funcionam com endereço completo;
+         o build as preenche ou as remove, conforme o endereço for conhecido) -->
+    <link rel="canonical" href="__SITE_URL__/" />
     <meta property="og:url" content="__SITE_URL__/" />
     <meta property="og:image" content="__SITE_URL__/assets/img/og-capa.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="Dra. Isabela Palhares, cirurgiã-dentista em Patos de Minas, MG." />
     <meta name="twitter:card" content="summary_large_image" />
+    <!-- url-absoluta:fim -->
 
     <!-- Ícones -->
     <link rel="icon" href="/favicon.ico" sizes="48x48" />
@@ -62,6 +65,8 @@
       imagesizes="(max-width: 899px) 78vw, 420px"
       fetchpriority="high"
     />
+
+    <!--schema-->
 
     <script>
       /* Marca que o JavaScript está ativo: só então o CSS esconde os blocos
