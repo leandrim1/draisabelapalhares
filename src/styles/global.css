@@ -486,7 +486,7 @@ p {
 
 .hero__grade {
   display: grid;
-  gap: clamp(2.5rem, 7vw, 3.5rem);
+  gap: clamp(1.75rem, 5vw, 2.5rem);
   align-items: center;
 }
 
@@ -500,10 +500,14 @@ p {
   margin-bottom: 1.1rem;
 }
 
-/* Retrato em arco */
+/* Retrato em arco.
+   Em telas estreitas ele sobe para o topo da seção, antes do texto. A ordem
+   no HTML continua sendo título, texto e foto: assim o leitor de tela e os
+   buscadores encontram o h1 primeiro, e só a posição na tela muda. */
 .hero__retrato {
+  order: -1;
   position: relative;
-  width: min(78vw, 360px);
+  width: min(72vw, 320px);
   margin-inline: auto;
 }
 
@@ -1113,6 +1117,11 @@ p {
     gap: 0.85rem;
   }
 
+  /* No tablet o retrato abre um pouco, para não ficar perdido na largura. */
+  .hero__retrato {
+    width: min(52vw, 380px);
+  }
+
   .sobre__texto {
     text-align: left;
   }
@@ -1195,6 +1204,7 @@ p {
   }
 
   .hero__retrato {
+    order: 0;
     width: min(100%, 420px);
     margin-inline: auto 0;
   }
