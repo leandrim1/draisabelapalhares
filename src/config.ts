@@ -7,18 +7,17 @@
 
 export const CONFIG = {
   /** Número de WhatsApp no formato internacional, somente dígitos.
-   *  Ex.: (34) 99999-9999 em Patos de Minas → '5534999999999'
-   *  >>> PREENCHER <<< enquanto estiver com 'X' os links não funcionam. */
-  WHATSAPP_NUMBER: '55XXXXXXXXXXX',
+   *  55 (Brasil) + 34 (DDD) + 99198-1265. */
+  WHATSAPP_NUMBER: '5534991981265',
 
   /** Registro no Conselho Regional de Odontologia.
    *  Pré-preenchido a partir da bio do Instagram e da marca-d'água das fotos
    *  ("CRO/MG 66094"). >>> CONFIRMAR antes de publicar <<< */
   CRO: 'CRO-MG 66094',
 
-  /** URL completa do perfil no Instagram (ex.: 'https://instagram.com/usuario').
-   *  Mantenha '#' para esconder o ícone do Instagram no site. */
-  INSTAGRAM_URL: '#',
+  /** URL completa do perfil no Instagram.
+   *  Use '#' para esconder o ícone do Instagram no site. */
+  INSTAGRAM_URL: 'https://www.instagram.com/draisabelapalhares',
 
   /** Domínio final do site — usado nas meta tags de compartilhamento (Open Graph). */
   SITE_URL: 'https://draisabelapalhares.com.br',

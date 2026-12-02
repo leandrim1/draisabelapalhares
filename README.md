@@ -15,9 +15,9 @@ Tudo o que precisa de ajuste está em **`src/config.ts`**:
 
 | Campo | Situação | O que fazer |
 |---|---|---|
-| `WHATSAPP_NUMBER` | **Pendente** | Trocar `55XXXXXXXXXXX` pelo número real, só com dígitos e código do país. Ex.: `(34) 99999-9999` → `5534999999999`. Enquanto estiver com `X`, nenhum botão de WhatsApp funciona. |
+| `WHATSAPP_NUMBER` | ✅ Preenchido | `5534991981265`. |
+| `INSTAGRAM_URL` | ✅ Preenchido | `https://www.instagram.com/draisabelapalhares`. |
 | `CRO` | **Confirmar** | Está como `CRO-MG 66094`, valor retirado da bio do Instagram e da marca-d'água das fotos. Confirme que está correto. |
-| `INSTAGRAM_URL` | **Pendente** | Colocar a URL completa do perfil. Enquanto estiver `'#'`, o ícone do Instagram fica escondido no site (nada quebra). |
 | `SITE_URL` | **Confirmar** | Domínio final. Alimenta as meta tags de compartilhamento, o `canonical`, o `robots.txt` e o `sitemap.xml`. |
 
 Além disso: **confirmar a autorização de uso de imagem** dos pacientes das três
@@ -80,6 +80,6 @@ public/assets/img/      imagens otimizadas em WebP + monograma PNG
 
 ## Verificações feitas
 
-Lighthouse (mobile, build de produção): desempenho 95 · acessibilidade 100 ·
+Lighthouse (mobile, build de produção): desempenho 96 · acessibilidade 100 ·
 boas práticas 100 · SEO 100. Testado em 375px, 768px e 1280px, com navegação
 por teclado no menu, no acordeão e no lightbox.
